@@ -1,0 +1,7 @@
+{
+  "name": "small-business-management-backend",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {"dev": "nodemon server.js", "start": "node server.js"}
+}
