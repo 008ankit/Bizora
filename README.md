@@ -328,14 +328,29 @@ Add your project demonstration video link here:
 
 ---
 
-## 8. AI Development Experience
+## 8. AI Development Experience – Code0
 
-<!-- Write your Code0 experience here. -->
+My overall experience using Code0 during the development of this project was good. It is an easy-to-use tool with several useful features that make the development process more convenient and efficient. One of its main advantages is its quick response and scanning time. It provides explanations in a clear, accurate, and well-structured manner, making it easier to understand different parts of the code.
 
-## 9. Specific Tasks Where Code0 Was Used
+However, I did experience some limitations, especially when explaining and reviewing code. Sometimes, the explanations did not cover the complete logic or the relationship between different files and components. During code reviews, it could occasionally overlook small errors, miss certain edge cases, or suggest changes without fully considering the existing project structure. In some situations, I also needed to provide additional instructions to get the exact explanation or modification I wanted.
 
-<!-- Mention 3–5 specific development tasks where you used Code0. -->
+Despite these limitations, its overall responses were helpful and generally well-organized. Another useful feature is its built-in ability to ask the user whether any changes are required. This makes the interaction more convenient, as users can request modifications and refine the results according to their requirements.
 
+Overall, Code0 was a helpful AI development assistant that made coding, understanding code, and reviewing different parts of the project easier. Its simple interface, useful features, quick responses, and structured explanations contributed positively to my development experience.
+
+## 9. Specific Tasks Performed Using Code0
+
+I used Code0 for the following five major tasks during the development of this project:
+
+1. **Code Review and File Integration:** Used Code0 to review project files, check the integration between frontend and backend components, and identify possible disconnections or inconsistencies between different files and modules.
+
+2. **Error Analysis and Debugging:** Used Code0 to analyse errors encountered during development, identify their possible causes, suggest appropriate solutions, and assist in debugging.
+
+3. **Database Integration and Technical Clarification:** Used Code0 to assist with database integration, verify communication between the application and the database, and clarify technical doubts related to code, functionality, and project implementation.
+
+4. **Code Suggestions and Development:** Used Code0 to suggest suitable code snippets, functions, and implementation approaches for different features, helping me write code and develop new functionalities.
+
+5. **Code Correction and Improvement:** Used Code0 to identify issues in existing code, suggest corrected versions, and improve the code to meet the project's requirements and work properly.
 ---
 
 ## Conclusion
