@@ -194,7 +194,7 @@ Install the following before setting up the project:
 ### Step 1: Clone the Repository
 
 ```bash
-git clone <your-github-repository-url>
+git clone <https://github.com/008ankit/Bizora.git>
 ```
 
 Navigate to the project directory:
@@ -284,7 +284,8 @@ Register a new account or log in with an existing account to access the Bizora d
 Add screenshots of the actual application to the repository to demonstrate its functionality.
 
 Suggested screenshots:
-
+![Landing Page](image.png)
+![Features](image-1.png)
 | Screenshot | Description |
 |---|---|
 | Landing Page | Application introduction and navigation |
